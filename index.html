@@ -1,0 +1,240 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raman Mohammed Abdullah - CV</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&amp;display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0f172a;
+    --card:#111827;
+    --accent:#22d3ee;
+    --text:#e5e7eb;
+    --muted:#94a3b8;
+    --chip:#1f2937;
+  }
+  *{box-sizing:border-box}
+  body {
+    font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: radial-gradient(1200px 600px at 20% -10%, #1f2937 0%, transparent 60%) , var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+  }
+  .container{
+    max-width: 980px;
+    margin: 40px auto;
+    padding: 0 20px;
+  }
+  header{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 14px;
+    text-align: center;
+    margin-bottom: 24px;
+  }
+  .name{
+    font-size: clamp(28px, 4vw, 44px);
+    font-weight: 800;
+    letter-spacing: .3px;
+  }
+  .subtitle{
+    font-size: 16px;
+    color: var(--muted);
+  }
+  .contacts{
+    display:flex;flex-wrap:wrap;gap:10px;justify-content:center
+  }
+  .contacts a, .contacts span{
+    text-decoration:none;
+    color: var(--text);
+    background: var(--chip);
+    padding: 6px 10px;
+    border-radius: 999px;
+    font-size: 14px;
+    border:1px solid #334155;
+  }
+  .grid{
+    display:grid;
+    grid-template-columns: 1fr;
+    gap:18px;
+  }
+  @media(min-width: 900px){
+    .grid{grid-template-columns: 2fr 1fr;}
+  }
+  .card{
+    background: linear-gradient(180deg, rgba(34,197,94,0.04), rgba(34,197,94,0) 70%), var(--card);
+    border:1px solid #1f2937;
+    border-radius: 16px;
+    padding: 18px 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.25);
+  }
+  h2{
+    margin:0 0 10px;
+    font-size: 18px;
+    letter-spacing:.2px;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  .section + .section{margin-top:18px}
+  .item{margin-bottom:14px}
+  .title{font-weight:600}
+  .row{display:flex;justify-content:space-between;gap:10px}
+  .company{color:#a5b4fc}
+  .date{color:var(--muted); font-size: 14px;}
+  ul{margin:8px 0 0 18px}
+  li{margin-bottom:6px}
+  .skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+  .skill{background:#0b1220;border:1px solid #1f2937;border-radius:999px;padding:6px 10px;font-size:14px}
+  footer{margin:24px 0; text-align:center; color:var(--muted); font-size:14px}
+  .actions{display:flex;gap:10px;justify-content:center;margin: 14px 0 26px}
+  .btn{
+    cursor:pointer;
+    background: var(--accent);
+    color:#04252a;
+    border:none;
+    padding:10px 14px;
+    border-radius: 10px;
+    font-weight:600;
+  }
+  .btn.secondary{background:#1f2937;color:#e5e7eb;border:1px solid #334155}
+  a.btn{display:inline-block}
+</style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="name">Raman Mohammed Abdullah</div>
+      <div class="subtitle">Biomedical Engineer • Ultrasound &amp; Dental Devices • Sales/Technical</div>
+      <div class="contacts">
+        <span>Duhok, Iraq</span>
+        <a href="mailto:ramanduhoki11@gmail.com">ramanduhoki11@gmail.com</a>
+        <a href="tel:+9640000000000">+9647508305949</a>
+        <a href="https://www.linkedin.com/in/raman-mohammad-6012501b8?utm_source=share&amp;utm_campaign=share_via&amp;utm_content=profile&amp;utm_medium=ios_app" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </header>
+
+    <div class="actions">
+      <button class="btn" onclick="window.print()">Print / Save as PDF</button>
+      <a class="btn secondary" download="raman-cv.html" href="#">Download HTML</a>
+    </div>
+
+    <div class="grid">
+      <main class="card">
+        <section class="section">
+          <h2>Professional Summary</h2>
+          <p>Biomedical engineer with ~2 years of hospital technical experience. Hands-on with installation, troubleshooting, and maintenance of medical and dental equipment. Supported field sales, demos, and training for digital dentistry (3D printers, intraoral scanners, implants) and ultrasound systems.</p>
+        </section>
+
+        <section class="section">
+          <h2>Experience</h2>
+
+          <div class="item">
+            <div class="row">
+              <div class="title">Sales Specialist <span class="company">• Vanset (Dental Care)</span></div>
+              <div class="date">2024 – 2025</div>
+            </div>
+            <ul>
+              <li>In-field visits to dental clinics; introduced 3D printers (SprintRay, UNIZ), Graphy resins, Medit intraoral scanners, Osstem implants, and Karl Kaps microscope.</li>
+              <li>Delivered hands-on training for device installation, basic troubleshooting, and workflow setup.</li>
+              <li>Coordinated with engineering team in Erbil for advanced installs and maintenance.</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <div class="row">
+              <div class="title">Biomedical Engineer <span class="company">• Hospital (Duhok)</span></div>
+              <div class="date">2022 – 2024</div>
+            </div>
+            <ul>
+              <li>Maintained and repaired medical devices across departments; logged PM and CM activities.</li>
+              <li>Assisted with acceptance testing and onboarding of new equipment.</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <div class="row">
+              <div class="title">Internship &amp; Thesis <span class="company">• Germany</span></div>
+              <div class="date">2021 – 2022</div>
+            </div>
+            <ul>
+              <li>9‑month internship with thesis work in biomedical systems; exposure to device evaluation.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Education</h2>
+          <div class="item">
+            <div class="row">
+              <div class="title">B.Sc. in Biomedical Engineering <span class="company">• University of Duhok</span></div>
+              <div class="date">2017 – 2022</div>
+            </div>
+          </div>
+          <div class="item">
+            <div class="row">
+              <div class="title">Double Degree Program in Biomedical Engineering <span class="company">• Technische Hochschule Mittelhessen (THM), Giessen, Germany</span></div>
+              <div class="date">2021 – 2022</div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Projects &amp; Highlights</h2>
+          <ul>
+            <li>Prepared interview material and product briefs for Samsung ultrasound line (HS30–V8, HERA W10, RS85 Prestige).</li>
+            <li>Optimized clinic workflow for 3D printing crowns/surgical guides with SprintRay + Medit.</li>
+          </ul>
+        </section>
+      </main>
+
+      <aside class="card">
+        <section class="section">
+          <h2>Skills</h2>
+          <div class="skills">
+            <span class="skill">Device Installation</span>
+            <span class="skill">Troubleshooting</span>
+            <span class="skill">Preventive Maintenance</span>
+            <span class="skill">3D Printing (SprintRay/UNIZ)</span>
+            <span class="skill">Medit i700/i600/i900</span>
+            <span class="skill">Osstem Implants</span>
+            <span class="skill">Ultrasound Basics</span>
+            <span class="skill">Customer Training</span>
+            <span class="skill">Sales Visits &amp; Demos</span>
+            <span class="skill">Communication</span>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Languages</h2>
+          <ul>
+            <li>Kurdish — Native</li>
+            <li>Arabic — Fluent</li>
+            <li>English — Advanced</li>
+          </ul>
+        </section>
+
+        <section class="section">
+          <h2>Contact</h2>
+          <p>Available for roles in ultrasound sales, medical device support, or dental tech.</p>
+        </section>
+      </aside>
+    </div>
+
+    <footer>© 2025 Raman Mohammed Abdullah</footer>
+  </div>
+
+<script>
+  // Enable the "Download HTML" button to save this file itself
+  (function() {
+    var btn = document.querySelector('a.btn.secondary');
+    if(!btn) return;
+    // Create a Blob of the current document's HTML
+    var html = '<!DOCTYPE html>' + document.documentElement.outerHTML;
+    var blob = new Blob([html], {type: 'text/html'});
+    var url = URL.createObjectURL(blob);
+    btn.href = url;
+  })();
+</script></body></html>
